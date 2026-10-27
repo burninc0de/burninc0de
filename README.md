@@ -14,7 +14,6 @@ I spend my days hacking away at manuscripts and my nights wrangling bits and byt
 ### ∴ Projects I Actually Finished (Mostly)
 * **[helowrite](https://github.com/burninc0de/helowrite)** – A minimalist, distraction-free sanctuary for prose. Built to eliminate the friction between thought and text.
 * **[epub-moe](https://github.com/burninc0de/epub-moe)** – A web-based editor for surgical precision in EPUB media overlays. Because sometimes "auto-sync" just doesn't cut it for language learners.
-* **[socialsox](https://github.com/burninc0de/socialsox)** – A cross-platform desktop app for shouting into the void (Mastodon, X, Bluesky) without losing your mind.
 
 ### ∶ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
