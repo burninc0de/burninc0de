@@ -11,9 +11,16 @@ I spend my days hacking away at manuscripts and my nights wrangling bits and byt
 * **The Night Shift:** Open source enjoyer, Linux desktop convert (CachyOS/Omarchy), and builder of niche tools.
 * **Workflow:** If a task exists, it should be a script. If a script exists, it will free up precious time to write another script.
 
-### ∴ Projects I Actually Finished (Mostly)
+### ∴ Applications
 * **[helowrite](https://github.com/burninc0de/helowrite)** – A minimalist, distraction-free sanctuary for prose. Built to eliminate the friction between thought and text.
 * **[epub-moe](https://github.com/burninc0de/epub-moe)** – A web-based editor for surgical precision in EPUB media overlays. Because sometimes "auto-sync" just doesn't cut it for language learners.
+
+### ∶ Tooling
+Smaller things that fix one specific annoyance and then get out of the way.
+* **[ambientd](https://github.com/burninc0de/ambientd)** – Zero-dependency Rust daemon that drives screen and keyboard backlight off your ambient light sensor. Kernel-level, so it neither knows nor cares which compositor you run.
+* **[asusbacklight](https://github.com/burninc0de/asusbacklight)** – Kills the keyboard backlight after a few idle seconds and restores it the moment you type. Does what the ASUS firmware refuses to.
+* **[Stealth Dock](https://github.com/burninc0de/burninc0de.dock)** – An auto-hiding Quickshell dock that only appears when your workspace is empty, and never negotiates itself into your layout. For the moments your hands want a mouse instead of a keybind.
+* **[Filtered Taskbar](https://github.com/burninc0de/kde-filtered-taskbar)** – A Plasma 6 taskbar that shows only the apps you name and nothing else. Distraction-free by configuration.
 
 ### ∶ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
